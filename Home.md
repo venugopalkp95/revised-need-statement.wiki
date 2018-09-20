@@ -1,6 +1,6 @@
 
 # PHASE 1: PROBLEM DEFINATION 
-##  CASE STUDY:
+## CASE STUDY:
 1. NEED STATEMENT: Automated missile launcher
 2. DESIGNERS: prithviraj.sk, Venugopal.k.p, Shivani.D, Anjali.C   
 3. CLIENTS: Manikanta Sir	
@@ -8,8 +8,7 @@
 Questions such as	This question helps the designer to
 What do u want the machine to do?	
 
-
-    ## IDENTIFY CLIENTS  OBJECTIVE
+ ## IDENTIFY CLIENTS  OBJECTIVE
 
 What kind of material to be used?	
 What should be the weight of the machine?	
