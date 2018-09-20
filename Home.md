@@ -57,6 +57,7 @@ Based on the information gathered through interaction with client, initial surve
 
 1.3 identify constraints 
 1. Cost of the machine should be Rs.4000/-
+
 2. To launch a minimum distance of 8 feet
 
 Revised problem definition:
@@ -64,7 +65,9 @@ To design an automated missile launcher which should launch the missiles at mini
 
 1.4 identify functions 
 1. launcher should be wireless controlled
+
 2. Terrain movable
+
 3. Hit the target with accuracy
 
 
