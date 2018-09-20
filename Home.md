@@ -9,7 +9,7 @@ Questions such as	This question helps the designer to
 What do u want the machine to do?	
 
 
-    ##     IDENTIFY CLIENTS  OBJECTIVE
+    ## IDENTIFY CLIENTS  OBJECTIVE
 
 What kind of material to be used?	
 What should be the weight of the machine?	
@@ -39,21 +39,27 @@ a. user friendly
 b. should have minimum weight 
 c. should be precise in dimensions
 d. maintenance 
+
 ## 1.2 prioritize the identified design objectives 
 Priority among various objectives is set through a technique called pair wise comparison chart (pcc)
+
 Goals	User friendly	Weight  	dimension	maintenance	Score
 User friendly	****	1	1	1	3
 Weight  	0	****	0	0	0
 dimensions	0	1	****	0	1
 maintenance	0	1	1	****	2
 
-Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows 
+Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows
+ 
 ###  To design an automated missile launcher which should be user friendly and to should have minimum weight along with it precise in dimensions and manufactured with available materials.
+
 1.3 identify constraints 
 1. Cost of the machine should be Rs.4000/-
 2. To launch a minimum distance of 8 feet
+
 Revised problem definition:
 To design an automated missile launcher which should launch the missiles at minimum distance of 8 feet and should be user friendly. The launcher should be of minimum weight and with precise in dimensions and manufactured with available materials within Rs.4000/-.
+
 1.4 identify functions 
 1. launcher should be wireless controlled
 2. Terrain movable
@@ -62,8 +68,8 @@ To design an automated missile launcher which should launch the missiles at mini
 
 
 
-Revised problem definition:
- To design an automated missile launcher which should hit the target with accuracy. The tank should launch at least 4 missiles at the minimum distance of 8 feet. The launcher should be of minimum weight and with precise in dimensions which should be user friendly and manufactured with available materials within Rs.4000/-. The launcher should be wireless controlled and terrain movable. 
+ ##  Revised problem definition:
+ ### To design an automated missile launcher which should hit the target with accuracy. The tank should launch at least 4 ### missiles at the minimum distance of 8 feet. The launcher should be of minimum weight and with precise in dimensions ### which should be user friendly and manufactured with available materials within Rs.4000/-. The launcher should be ### ### wireless controlled and terrain movable. 
 
 
 
