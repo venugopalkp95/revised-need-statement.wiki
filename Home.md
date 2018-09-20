@@ -53,17 +53,17 @@ maintenance	0	1	1	****	2
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows
  
-###  To design an automated missile launcher which should be user friendly and to should have minimum weight along with it precise in dimensions and manufactured with available materials.
+ ###  To design an automated missile launcher which should be user friendly and to should have minimum weight along with it precise in dimensions and manufactured with available materials.
 
-1.3 identify constraints 
+## 1.3 identify constraints 
 1. Cost of the machine should be Rs.4000/-
 
 2. To launch a minimum distance of 8 feet
 
-Revised problem definition:
-To design an automated missile launcher which should launch the missiles at minimum distance of 8 feet and should be user friendly. The launcher should be of minimum weight and with precise in dimensions and manufactured with available materials within Rs.4000/-.
+## Revised problem definition:
+### To design an automated missile launcher which should launch the missiles at minimum distance of 8 feet and should be user friendly. The launcher should be of minimum weight and with precise in dimensions and manufactured with available materials within Rs.4000/-.
 
-1.4 identify functions 
+## 1.4 identify functions 
 1. launcher should be wireless controlled
 
 2. Terrain movable
