@@ -69,7 +69,7 @@ To design an automated missile launcher which should launch the missiles at mini
 
 
  ##  Revised problem definition:
- ### To design an automated missile launcher which should hit the target with accuracy. The tank should launch at least 4 ### missiles at the minimum distance of 8 feet. The launcher should be of minimum weight and with precise in dimensions ### which should be user friendly and manufactured with available materials within Rs.4000/-. The launcher should be ### ### wireless controlled and terrain movable. 
+ ### To design an automated missile launcher which should hit the target with accuracy. The tank should launch at least 4 missiles at the minimum distance of 8 feet. The launcher should be of minimum weight and with precise in dimensions which should be user friendly and manufactured with available materials within Rs.4000/-. The launcher should be ###  wireless controlled and terrain movable. 
 
 
 
