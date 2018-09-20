@@ -5,7 +5,8 @@
 2. DESIGNERS: prithviraj.sk, Venugopal.k.p, Shivani.D, Anjali.C   
 3. CLIENTS: Manikanta Sir	
 4. USER: Manikanta Sir
-Questions such as||This question helps the designer to
+
+Questions such as!!This question helps the designer to
 What do u want the machine to do?|	
 
  ## IDENTIFY CLIENTS  OBJECTIVE
