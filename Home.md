@@ -35,8 +35,11 @@ General tanks fire in front tanks 	The machine should fire in and back direction
 
 ## 1.1 Prepare a list of design objective
 a. user friendly
+
 b. should have minimum weight 
+
 c. should be precise in dimensions
+
 d. maintenance 
 
 ## 1.2 prioritize the identified design objectives 
